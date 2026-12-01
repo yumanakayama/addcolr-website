@@ -4,12 +4,12 @@ HTML + CSS のみ。JavaScript、問い合わせフォーム、解析タグ、�
 
 ## 構成
 
-- `site/index.html` トップページ・お問い合わせ
-- `site/privacy.html` プライバシーポリシー（案）
-- `site/terms.html` 利用規約（案）
-- `site/style.css` 共通デザイン
+- `docs/index.html` トップページ・お問い合わせ
+- `docs/privacy.html` プライバシーポリシー（案）
+- `docs/terms.html` 利用規約（案）
+- `docs/style.css` 共通デザイン
 
-`site/index.html` をブラウザで開けばローカル確認できます。メールアドレスは `support@example.com`（予約済みの例示用ドメイン）を使用しています。実際に受信できるアドレスにすべて差し替え、動作を確認してください。
+`docs/index.html` をブラウザで開けばローカル確認できます。メールアドレスは `info@naka-y.com`を使用しています。公開後に受信を確認してください。
 
 ## 公開前チェック（公開の承認ではありません）
 
@@ -20,14 +20,14 @@ HTML + CSS のみ。JavaScript、問い合わせフォーム、解析タグ、�
 - [ ] 7日間保持設定、正式な日次回数上限、購入価格・返金条件・対応OS・配信対象を本番仕様と照合。
 - [ ] 販売主体（App Storeの契約・決済形態を含む）と特商法その他の適用を確認し、必要な表示を追加。氏名・住所・電話番号を省略する場合は法令の要件と実際の開示体制を確認。3ページ構成を希望しているため現時点では別の法定表示ページを作っていない。必要なら利用規約とは区別した見出し・入口を追加する。
 - [ ] 規約の提示方法・同意の要否、Appleの使用許諾契約との関係、App Store Connectのプライバシー回答・アプリ内の同意/削除・審査用説明を確認。
-- [ ] 正式版の発効日を決定し、ドラフト表示（`.draft` の要素、`class="pending"` の確認用記述、仮アドレスの注記）を正式内容に置き換える。未確認事項を単に隠して公開しない。
+- [ ] 正式版の発効日を決定し、ドラフト表示（`.draft` の要素、`class="pending"` の確認用記述）を正式内容に置き換える。未確認事項を単に隠して公開しない。
 - [ ] 実際のページURLとメール送信を確認し、アプリ内の各リンクおよびApp Store Connectに設定する。
 
-## ホスティング案
+## ホスティング
 
-GitHubの別のPrivateリポジトリに本フォルダの内容を置き、Cloudflare Pages等で `site` ディレクトリだけを静的公開する想定です。クラウド側の管理画面・利用条件は設定時に確認してください。ビルドコマンドは不要、公開ディレクトリは `site`。READMEは公開ディレクトリ外に置いてください。アプリ本体やSecretsをサイト用リポジトリに含めないでください。
+公開リポジトリ `yumanakayama/addcolr-website` の `main` ブランチにある `docs` フォルダを GitHub Pages で配信します。トップページは `https://yumanakayama.github.io/addcolr-website/`、プライバシーポリシーは `privacy.html`、利用規約は `terms.html` です。
 
-正式URL発行後、トップページ（サポートURL）、`privacy.html`、`terms.html`、`index.html#contact` をアプリ側に設定します。アプリの公開、GitHubへのpush、Cloudflare設定は未実施です。
+正式版に更新した後、ページURLと問い合わせ先を確認し、アプリ内のリンクとApp Store Connectに設定します。
 
 ## 参照
 
@@ -38,6 +38,6 @@ GitHubの別のPrivateリポジトリに本フォルダの内容を置き、Clou
 - 個人情報保護委員会 Q&A：https://www.ppc.go.jp/personalinfo/faq/APPI_QA/
 - 個人情報保護委員会 国外委託・クラウド：https://www.ppc.go.jp/all_faq_index/faq1-q10-24/ および https://www.ppc.go.jp/all_faq_index/faq1-q10-25/
 - 消費者庁 通信販売広告Q&A：https://www.no-trouble.caa.go.jp/qa/advertising.html
-- Cloudflare Pages Git連携：https://developers.cloudflare.com/pages/get-started/git-integration/
+- GitHub Pages の公開設定：https://docs.github.com/en/pages/getting-started-with-github-pages/configuring-a-publishing-source-for-your-github-pages-site
 
 法律文書は仕様書に基づく初稿であり、法的適合性や審査合格を保証するものではありません。実装・運用と一致する正式版にしてから審査に使用してください。
